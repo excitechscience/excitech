@@ -318,3 +318,5 @@ html{scroll-padding-top:42px}
   .story-box p{text-align:left}
   .story-box::before{font-size:6rem}
 }
+/* spacing between "What we offer" intro lines */
+#expertise .sec-head p span + span{margin-top:.9rem}
