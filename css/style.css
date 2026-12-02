@@ -263,3 +263,58 @@ html{scroll-padding-top:42px}
 .tb-nav[hidden]{display:none}
 .tb-nav a{padding:.65rem 1.3rem;text-decoration:none;color:var(--cream);font-weight:700;font-size:.95rem}
 .tb-nav a:hover{background:rgba(246,242,230,.1);color:var(--gold)}
+/* ===== OUR STORY ===== */
+#story{padding:3rem 0 4rem}
+.story-box{
+  position:relative;
+  max-width:980px;
+  margin-inline:auto;
+  padding:2.6rem clamp(1.4rem,4vw,3rem);
+  background:linear-gradient(160deg,var(--paper),var(--sage-light));
+  border:1px solid rgba(77,90,47,.22);
+  border-left:8px solid var(--olive);
+  border-radius:20px;
+  box-shadow:0 30px 60px -30px rgba(47,56,28,.45);
+  overflow:hidden;
+}
+.story-box::before{
+  content:"\201C";
+  position:absolute;top:-.2em;right:.25em;
+  font-family:'Bebas Neue',Impact,sans-serif;
+  font-size:9rem;line-height:1;
+  color:var(--gold);opacity:.25;
+  pointer-events:none;
+}
+.story-box h2{
+  position:relative;
+  font-size:clamp(2.2rem,5vw,3.2rem);
+  color:var(--olive);
+  padding-bottom:.9rem;
+  margin-bottom:1.4rem;
+}
+.story-box h2::after{
+  content:"";position:absolute;left:0;bottom:0;width:90px;height:4px;border-radius:4px;
+  background:linear-gradient(90deg,var(--gold),var(--sage));
+}
+.story-box h2 span{
+  display:block;
+  margin-top:.4rem;
+  font-size:.5em;
+  letter-spacing:.1em;
+  color:var(--gold);
+}
+.story-box p{
+  position:relative;
+  font-size:1.08rem;
+  line-height:1.8;
+  color:var(--ink);
+  text-align:justify;
+}
+.story-box p + p{margin-top:1.1rem}
+.story-box strong{color:var(--olive-dark)}
+
+@media (max-width:640px){
+  .story-box{border-left-width:6px;padding:2rem 1.3rem}
+  .story-box p{text-align:left}
+  .story-box::before{font-size:6rem}
+}
