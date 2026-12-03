@@ -344,3 +344,6 @@ html{scroll-padding-top:42px}
   .hotline-track,.hotline-badge{animation:none}
   .hotline-view{overflow-x:auto}
 }
+/* tighter gap between Our Story and What we offer */
+#story{padding-bottom:1rem}
+#expertise{padding-top:1.5rem}
