@@ -320,3 +320,27 @@ html{scroll-padding-top:42px}
 }
 /* spacing between "What we offer" intro lines */
 #expertise .sec-head p span + span{margin-top:.9rem}
+/* KEAM 2027 highlighted hotline */
+.hotline{display:flex;align-items:stretch;margin-top:2.5rem;border-radius:14px;overflow:hidden;
+  background:linear-gradient(90deg,var(--gold),#d4ad63);
+  border:2px solid var(--olive-dark);
+  box-shadow:0 16px 30px -16px rgba(47,56,28,.6)}
+.hotline-badge{flex:0 0 auto;display:grid;place-items:center;padding:0 1.2rem;
+  background:var(--olive-dark);color:var(--gold);
+  font-family:'Bebas Neue',Impact,sans-serif;font-size:1.5rem;letter-spacing:.12em;
+  animation:hl-blink 1.4s ease-in-out infinite}
+.hotline-view{flex:1;min-width:0;overflow:hidden;white-space:nowrap;padding:.85rem 0}
+.hotline-track{display:inline-flex;animation:hl-run 30s linear infinite}
+.hotline-track span{font-family:'Bebas Neue',Impact,sans-serif;font-size:1.6rem;letter-spacing:.08em;
+  color:var(--olive-dark);padding-right:4rem}
+.hotline:hover .hotline-track{animation-play-state:paused}
+@keyframes hl-run{to{transform:translateX(-50%)}}
+@keyframes hl-blink{0%,100%{opacity:1}50%{opacity:.55}}
+@media (max-width:640px){
+  .hotline-badge{padding:0 .8rem;font-size:1.2rem}
+  .hotline-track span{font-size:1.3rem}
+}
+@media (prefers-reduced-motion:reduce){
+  .hotline-track,.hotline-badge{animation:none}
+  .hotline-view{overflow-x:auto}
+}
